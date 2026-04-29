@@ -198,3 +198,4 @@ out/
 src/axolotl/_version.py
 .testmon/
 .ci_source_refreshed
+.omx/
